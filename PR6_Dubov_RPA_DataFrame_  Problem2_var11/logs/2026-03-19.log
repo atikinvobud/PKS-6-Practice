@@ -1,0 +1,281 @@
+2026-03-19T17:13:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:14:01+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\6a0ecee9-d1a0-4cf0-9809-aee19c181028\ser_os_237.py
+2026-03-19T17:14:02+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\6a0ecee9-d1a0-4cf0-9809-aee19c181028\ser_os_237.py Ошибка: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-03-19T17:14:02+0300 Окно выполнения: Процесс 1: ERROR:  ["The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all()."]
+2026-03-19T17:14:11+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:15:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:15:07+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\4252dcd1-215a-4eb2-ab6e-9144611d00be\ser_os_237.py
+2026-03-19T17:15:14+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\4252dcd1-215a-4eb2-ab6e-9144611d00be\ser_os_237.py Ошибка: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-03-19T17:15:14+0300 Окно выполнения: Процесс 1: ERROR:  ["The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all()."]
+2026-03-19T17:15:17+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:16:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:16:27+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\098cc4d8-77d8-4592-83ca-802f23918f85\ser_os_237.py
+2026-03-19T17:16:37+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\098cc4d8-77d8-4592-83ca-802f23918f85\ser_os_237.py
+2026-03-19T17:16:39+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:16:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:16:48+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\d83c5e81-f34f-41c9-a7ed-49169494886c\ser_os_237.py
+2026-03-19T17:17:01+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\d83c5e81-f34f-41c9-a7ed-49169494886c\ser_os_237.py
+2026-03-19T17:17:03+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:23:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:23:34+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\b46671ef-a7e8-43e2-af8c-750f19dc6e15\ser_os_237.py
+2026-03-19T17:23:39+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\b46671ef-a7e8-43e2-af8c-750f19dc6e15\ser_os_237.py
+2026-03-19T17:23:41+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:26:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:26:25+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\01c09b97-4046-46ce-8c68-5f7fa0b88366\ser_os_237.py
+2026-03-19T17:26:26+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\01c09b97-4046-46ce-8c68-5f7fa0b88366\ser_os_237.py Ошибка: unsupported operand type(s) for -: 'str' and 'str'
+2026-03-19T17:26:26+0300 Окно выполнения: Процесс 1: ERROR:  ["unsupported operand type(s) for -: 'str' and 'str'"]
+2026-03-19T17:26:31+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:30:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:30:03+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\bf33b375-63e1-46eb-b9fe-d8393effd902\ser_os_237.py
+2026-03-19T17:30:04+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\bf33b375-63e1-46eb-b9fe-d8393effd902\ser_os_237.py Ошибка: cannot convert the series to <class 'int'>
+2026-03-19T17:30:04+0300 Окно выполнения: Процесс 1: ERROR:  ["cannot convert the series to <class 'int'>"]
+2026-03-19T17:30:09+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:30:47+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:30:50+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\1f403cfe-79b2-47d4-932e-8940ddcfdf02\ser_os_237.py
+2026-03-19T17:30:51+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\1f403cfe-79b2-47d4-932e-8940ddcfdf02\ser_os_237.py Ошибка: 'expiry_date'
+2026-03-19T17:30:51+0300 Окно выполнения: Процесс 1: ERROR:  ["'expiry_date'"]
+2026-03-19T17:30:55+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:32:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:32:22+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:32:25+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:32:28+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\698bf56c-283d-4d0c-8ce5-febceb5902a2\ser_os_237.py
+2026-03-19T17:32:28+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\698bf56c-283d-4d0c-8ce5-febceb5902a2\ser_os_237.py Ошибка: string indices must be integers, not 'str'
+2026-03-19T17:32:28+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-19T17:32:35+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:32:45+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:32:47+0300 Окно выполнения: Процесс 1: ERROR:  ["stderr:","  File \"C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR6_Dubov_RPA_DataFrame_  Problem1_var11\\resource\\d8554552-25a4-4598-96d9-3fb4bee6ddb5\\ser_os_237.py\", line 58\r\n    timedelta_mod.timedelta_mod(,'subtract','%Y-%m-%d',dict(days=currentdate),block_text=\"Вычислить дату\",window_log=True, current_language=\"ru\")\r\n                                ^\r\nSyntaxError: invalid syntax\r\n"]
+2026-03-19T17:32:54+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:35:38+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:35:40+0300 Окно выполнения: Процесс 1: ERROR:  ["stderr:","  File \"C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR6_Dubov_RPA_DataFrame_  Problem1_var11\\resource\\2bed7cd0-81b6-4d9a-af17-2a93cef0182b\\ser_os_237.py\", line 60\r\n    timedelta_mod.timedelta_mod(,'subtract','%Y-%m-%d',dict(days=currentdate),block_text=\"Вычислить дату\",window_log=True, current_language=\"ru\")\r\n                                ^\r\nSyntaxError: invalid syntax\r\n"]
+2026-03-19T17:35:44+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:35:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:35:54+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\e58192bb-8b3a-49c4-8b4b-e9d0f863607f\ser_os_237.py
+2026-03-19T17:36:04+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:36:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:37:00+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\1017ebb9-5354-499c-bb29-742d429998c2\ser_os_237.py
+2026-03-19T17:37:00+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\1017ebb9-5354-499c-bb29-742d429998c2\ser_os_237.py Ошибка: can only concatenate str (not "int") to str
+2026-03-19T17:37:01+0300 Окно выполнения: Процесс 1: ERROR:  ["can only concatenate str (not \"int\") to str"]
+2026-03-19T17:37:05+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:37:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:37:15+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\b5fc4052-e66c-4db2-a337-32be9dd8fc90\ser_os_237.py
+2026-03-19T17:37:16+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\b5fc4052-e66c-4db2-a337-32be9dd8fc90\ser_os_237.py Ошибка: invalid literal for int() with base 10: '2026-03-19'
+2026-03-19T17:37:16+0300 Окно выполнения: Процесс 1: ERROR:  ["invalid literal for int() with base 10: '2026-03-19'"]
+2026-03-19T17:37:23+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:42:36+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:42:40+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\454ebcfe-c36e-4336-8037-be29c2771e31\ser_os_237.py
+2026-03-19T17:42:47+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:49:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:49:11+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\bca923f0-16d2-4a1d-8bd1-390048586099\ser_os_237.py
+2026-03-19T17:49:37+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:49:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:49:43+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\6bd07a72-c57c-4f1c-b422-84074fe43d3e\ser_os_237.py
+2026-03-19T17:50:05+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:51:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:51:26+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\21864d47-4944-43d0-9cee-4cb4817b3dd0\ser_os_237.py
+2026-03-19T17:51:38+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:52:10+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:52:13+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\ae34b8c1-d652-4ef1-adaa-ca0c2ca033ee\ser_os_237.py
+2026-03-19T17:52:30+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:52:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:52:53+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\41be1faa-461c-4f90-b391-13c75ad460dc\ser_os_237.py
+2026-03-19T17:53:28+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:53:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:53:49+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\bc984b9c-20fd-40b2-9b4d-546b3fe50df4\ser_os_237.py
+2026-03-19T17:54:01+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:56:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:56:11+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\7774fa36-9d58-4ade-9fdc-d92068c2f559\ser_os_237.py
+2026-03-19T17:56:27+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:56:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:56:58+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\b9dd7ed6-34c9-4b0c-9bd8-2ce52f0a3dd7\ser_os_237.py
+2026-03-19T17:57:18+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:57:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T17:57:25+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\0750d20d-5e18-43a6-bbab-a3f0f4469906\ser_os_237.py
+2026-03-19T17:58:34+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:02:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:02:08+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\3cee4406-dfaa-41f1-abdc-fca899139857\ser_os_237.py
+2026-03-19T18:02:46+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\3cee4406-dfaa-41f1-abdc-fca899139857\ser_os_237.py
+2026-03-19T18:02:48+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:03:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:03:04+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\5d3757dd-7b6e-497f-b2f0-618c44c5edd8\ser_os_237.py
+2026-03-19T18:03:21+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\5d3757dd-7b6e-497f-b2f0-618c44c5edd8\ser_os_237.py
+2026-03-19T18:03:23+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:04:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:04:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\fbd66043-fa09-42f0-a34a-ed1544a0bf07\ser_os_237.py
+2026-03-19T18:04:56+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\fbd66043-fa09-42f0-a34a-ed1544a0bf07\ser_os_237.py Ошибка: 'list' object has no attribute 'items'
+2026-03-19T18:04:56+0300 Окно выполнения: Процесс 1: ERROR:  ["'list' object has no attribute 'items'"]
+2026-03-19T18:05:00+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:06:00+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:06:03+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\d088b0fe-4747-4785-aafe-99ab34be774e\ser_os_237.py
+2026-03-19T18:06:27+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\d088b0fe-4747-4785-aafe-99ab34be774e\ser_os_237.py
+2026-03-19T18:06:29+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:08:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:08:38+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\8795a84b-d610-4419-bae0-079b72f2936e\ser_os_237.py
+2026-03-19T18:08:46+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\8795a84b-d610-4419-bae0-079b72f2936e\ser_os_237.py
+2026-03-19T18:08:48+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:08:50+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:08:53+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\342f4db2-8893-4978-9f24-dc6f0744a919\ser_os_237.py
+2026-03-19T18:09:01+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\342f4db2-8893-4978-9f24-dc6f0744a919\ser_os_237.py
+2026-03-19T18:09:03+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:09:16+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:09:19+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\6d79168d-5b7e-463c-9564-a25c8101b5b7\ser_os_237.py
+2026-03-19T18:09:33+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\6d79168d-5b7e-463c-9564-a25c8101b5b7\ser_os_237.py
+2026-03-19T18:09:35+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:11:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:11:15+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\821febe7-2613-413b-b465-15f0e439f603\ser_os_237.py
+2026-03-19T18:11:15+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\821febe7-2613-413b-b465-15f0e439f603\ser_os_237.py Ошибка: Title must have at least one character
+2026-03-19T18:11:16+0300 Окно выполнения: Процесс 1: ERROR:  ["Title must have at least one character"]
+2026-03-19T18:11:19+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:11:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:11:30+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\0d6168e8-f47a-406e-96e8-cfa8122b4307\ser_os_237.py
+2026-03-19T18:11:35+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\0d6168e8-f47a-406e-96e8-cfa8122b4307\ser_os_237.py
+2026-03-19T18:11:37+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:17:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:17:10+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\9ea5859c-87dc-4c31-af37-9d23548ec72e\ser_os_237.py
+2026-03-19T18:17:10+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\9ea5859c-87dc-4c31-af37-9d23548ec72e\ser_os_237.py Ошибка: [Errno 13] Permission denied: 'C:\\Users\\dubov\\OneDrive\\Рабочий стол\\PR6_Dubov_RPA_DataFrame_  Problem1_var11\\resource\\expiring_soon.xlsx'
+2026-03-19T18:17:10+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 13] Permission denied: 'C:\\\\Users\\\\dubov\\\\OneDrive\\\\Рабочий стол\\\\PR6_Dubov_RPA_DataFrame_  Problem1_var11\\\\resource\\\\expiring_soon.xlsx'"]
+2026-03-19T18:17:14+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:18:10+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:18:14+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\7b115ed9-0694-4a7a-bdee-ba0fcac1d4ab\ser_os_237.py
+2026-03-19T18:18:24+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\resource\7b115ed9-0694-4a7a-bdee-ba0fcac1d4ab\ser_os_237.py
+2026-03-19T18:18:26+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem1_var11\process\Процесс 1.json
+2026-03-19T18:37:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:37:42+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\e37907b4-168c-4857-a8c9-d75e30a918bc\ser_os_237.py
+2026-03-19T18:37:50+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\e37907b4-168c-4857-a8c9-d75e30a918bc\ser_os_237.py
+2026-03-19T18:37:52+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:38:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:38:31+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\be258645-87ad-4ad0-aa01-48d99f10e178\ser_os_237.py
+2026-03-19T18:38:41+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\be258645-87ad-4ad0-aa01-48d99f10e178\ser_os_237.py
+2026-03-19T18:38:43+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:40:25+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:40:28+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\221602ef-9c77-4da2-9220-b4b4eb12e391\ser_os_237.py
+2026-03-19T18:40:37+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\221602ef-9c77-4da2-9220-b4b4eb12e391\ser_os_237.py
+2026-03-19T18:40:39+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:43:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:43:08+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\e30d3c1d-c7df-4d6f-b27d-a42e1341ad83\ser_os_237.py
+2026-03-19T18:43:30+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\e30d3c1d-c7df-4d6f-b27d-a42e1341ad83\ser_os_237.py
+2026-03-19T18:43:32+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:46:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:46:35+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\24095a34-1ae5-4ce6-b260-e614efc4a5ba\ser_os_237.py
+2026-03-19T18:46:36+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\24095a34-1ae5-4ce6-b260-e614efc4a5ba\ser_os_237.py Ошибка: string indices must be integers, not 'str'
+2026-03-19T18:46:36+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-19T18:46:41+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:47:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:47:21+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\98416f60-d828-403e-bcc1-2f4ad4f0878e\ser_os_237.py
+2026-03-19T18:47:22+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\98416f60-d828-403e-bcc1-2f4ad4f0878e\ser_os_237.py Ошибка: string indices must be integers, not 'str'
+2026-03-19T18:47:22+0300 Окно выполнения: Процесс 1: ERROR:  ["string indices must be integers, not 'str'"]
+2026-03-19T18:47:28+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:48:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:48:07+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\a1c61005-bb03-467d-865c-23df05045c0f\ser_os_237.py
+2026-03-19T18:48:21+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:55:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:55:08+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\daec78f4-7952-4432-8538-cce0ea06ea95\ser_os_237.py
+2026-03-19T18:55:09+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\daec78f4-7952-4432-8538-cce0ea06ea95\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T18:55:09+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T18:55:13+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:56:14+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:56:17+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\94ce14a6-59be-42ae-af8f-9a3544166ef4\ser_os_237.py
+2026-03-19T18:56:18+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\94ce14a6-59be-42ae-af8f-9a3544166ef4\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T18:56:18+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T18:56:20+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:56:43+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:56:46+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\1df38ea4-bd63-4e91-bec4-e41ed20775ee\ser_os_237.py
+2026-03-19T18:56:47+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\1df38ea4-bd63-4e91-bec4-e41ed20775ee\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T18:56:47+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T18:56:51+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:57:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:57:27+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\9c4668c1-b850-4825-9e60-6f186501566c\ser_os_237.py
+2026-03-19T18:57:35+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\9c4668c1-b850-4825-9e60-6f186501566c\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T18:57:35+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T18:57:37+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:59:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:59:09+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\fc5ea96f-1cff-44f6-9b5c-ea1f57473feb\ser_os_237.py
+2026-03-19T18:59:10+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\fc5ea96f-1cff-44f6-9b5c-ea1f57473feb\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T18:59:11+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T18:59:14+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:59:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T18:59:22+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\c3f2e3e3-0320-497e-826e-959f96ea9cf6\ser_os_237.py
+2026-03-19T18:59:23+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\c3f2e3e3-0320-497e-826e-959f96ea9cf6\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T18:59:23+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T18:59:32+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:00:58+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:01:02+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\8381727e-9807-4855-964e-dd8343628f2c\ser_os_237.py
+2026-03-19T19:01:02+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\8381727e-9807-4855-964e-dd8343628f2c\ser_os_237.py Ошибка: 'quanity'
+2026-03-19T19:01:02+0300 Окно выполнения: Процесс 1: ERROR:  ["'quanity'"]
+2026-03-19T19:01:06+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:01:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:01:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\562a8a86-aa5a-4058-9de1-d711db50e209\ser_os_237.py
+2026-03-19T19:02:03+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\562a8a86-aa5a-4058-9de1-d711db50e209\ser_os_237.py Ошибка: list index out of range
+2026-03-19T19:02:03+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-19T19:02:07+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:03:23+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:03:26+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\eee19ee5-4e58-4111-86ad-d4ef2f423054\ser_os_237.py
+2026-03-19T19:03:26+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\eee19ee5-4e58-4111-86ad-d4ef2f423054\ser_os_237.py Ошибка: list index out of range
+2026-03-19T19:03:27+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-19T19:03:29+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:03:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:03:47+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\e4b7392f-0ace-4ee6-8858-9e15d98d336e\ser_os_237.py
+2026-03-19T19:03:52+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:04:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:04:14+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\914e5d11-2c66-4815-bfd1-912f492b016d\ser_os_237.py
+2026-03-19T19:04:21+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:09:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:09:08+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\34e1ba2c-ff4b-46df-a5af-728979dfae4b\ser_os_237.py
+2026-03-19T19:09:09+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\34e1ba2c-ff4b-46df-a5af-728979dfae4b\ser_os_237.py Ошибка: list index out of range
+2026-03-19T19:09:10+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-19T19:09:13+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:10:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:10:17+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\07da96c6-e714-439b-8dfd-ca03e715ead3\ser_os_237.py
+2026-03-19T19:10:23+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\07da96c6-e714-439b-8dfd-ca03e715ead3\ser_os_237.py Ошибка: list index out of range
+2026-03-19T19:10:23+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-19T19:10:24+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:10:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:10:52+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\854d6731-8d9c-40af-824a-cf48d3733f43\ser_os_237.py
+2026-03-19T19:10:57+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\854d6731-8d9c-40af-824a-cf48d3733f43\ser_os_237.py Ошибка: list index out of range
+2026-03-19T19:10:57+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-19T19:11:00+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:11:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:11:21+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\c4e2a34c-195d-4c5d-8e11-2aed429fda04\ser_os_237.py
+2026-03-19T19:11:39+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\c4e2a34c-195d-4c5d-8e11-2aed429fda04\ser_os_237.py Ошибка: list index out of range
+2026-03-19T19:11:39+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-03-19T19:11:41+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:13:58+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:02+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\cfea37b8-2943-4106-9bce-311f3b7deb49\ser_os_237.py
+2026-03-19T19:14:02+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\cfea37b8-2943-4106-9bce-311f3b7deb49\ser_os_237.py Ошибка: Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение
+2026-03-19T19:14:02+0300 Окно выполнения: Процесс 1: ERROR:  ["Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение"]
+2026-03-19T19:14:07+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:22+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\2855d992-ae29-4fe9-ab37-5bf9f19022f4\ser_os_237.py
+2026-03-19T19:14:23+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\2855d992-ae29-4fe9-ab37-5bf9f19022f4\ser_os_237.py Ошибка: Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение
+2026-03-19T19:14:23+0300 Окно выполнения: Процесс 1: ERROR:  ["Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение"]
+2026-03-19T19:14:29+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:45+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\5ac7b176-a7b9-49d7-9249-02ebcc17e546\ser_os_237.py
+2026-03-19T19:14:51+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\5ac7b176-a7b9-49d7-9249-02ebcc17e546\ser_os_237.py
+2026-03-19T19:14:53+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:14:59+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\24618516-78f3-491f-b5e6-3481f65b58dc\ser_os_237.py
+2026-03-19T19:15:00+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\24618516-78f3-491f-b5e6-3481f65b58dc\ser_os_237.py Ошибка: Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение
+2026-03-19T19:15:00+0300 Окно выполнения: Процесс 1: ERROR:  ["Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение"]
+2026-03-19T19:15:17+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:15:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:15:58+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\ac8b1eba-e5cc-40cc-9808-ab547fe7e707\ser_os_237.py
+2026-03-19T19:15:58+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\ac8b1eba-e5cc-40cc-9808-ab547fe7e707\ser_os_237.py Ошибка: Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение
+2026-03-19T19:15:59+0300 Окно выполнения: Процесс 1: ERROR:  ["Критическая ошибка при фильтрации: Для операции 'gt' необходимо указать значение"]
+2026-03-19T19:16:03+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:17:13+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:17:16+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\eb3f86e7-d72e-429a-b1c7-d133b425ae95\ser_os_237.py
+2026-03-19T19:17:17+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\eb3f86e7-d72e-429a-b1c7-d133b425ae95\ser_os_237.py Ошибка: Критическая ошибка при фильтрации: Для операции 'ne' необходимо указать значение
+2026-03-19T19:17:17+0300 Окно выполнения: Процесс 1: ERROR:  ["Критическая ошибка при фильтрации: Для операции 'ne' необходимо указать значение"]
+2026-03-19T19:17:20+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:17:47+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:17:51+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\9bfa040f-235e-4f82-bcc2-54393cc51587\ser_os_237.py
+2026-03-19T19:18:13+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\9bfa040f-235e-4f82-bcc2-54393cc51587\ser_os_237.py
+2026-03-19T19:18:15+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:19:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:19:12+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\b4fb255a-4de1-4df8-bd44-75139117d61f\ser_os_237.py
+2026-03-19T19:19:23+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\b4fb255a-4de1-4df8-bd44-75139117d61f\ser_os_237.py
+2026-03-19T19:19:24+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:23:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
+2026-03-19T19:23:59+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\b46e0f0f-aa7a-4398-bbe4-e470ee32e767\ser_os_237.py
+2026-03-19T19:24:08+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\resource\b46e0f0f-aa7a-4398-bbe4-e470ee32e767\ser_os_237.py
+2026-03-19T19:24:10+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR6_Dubov_RPA_DataFrame_  Problem2_var11\process\Процесс 1.json
